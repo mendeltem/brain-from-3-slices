@@ -1,0 +1,11 @@
+3 slices {'U-Net': 0.0815, 'transformer': 0.0811, 'hybrid': 0.0818, 'brains where the hybrid beats the U-Net': 25, 'brains where the hybrid beats the transformer': 21}
+6 slices {'U-Net': 0.0804, 'transformer': 0.0807, 'hybrid': 0.0794, 'brains where the hybrid beats the U-Net': 38, 'brains where the hybrid beats the transformer': 38}
+12 slices {'U-Net': 0.0665, 'transformer': 0.0754, 'hybrid': 0.0675, 'brains where the hybrid beats the U-Net': 8, 'brains where the hybrid beats the transformer': 50}
+24 slices {'U-Net': 0.0555, 'transformer': 0.0687, 'hybrid': 0.0557, 'brains where the hybrid beats the U-Net': 18, 'brains where the hybrid beats the transformer': 50}
+real brain {'error': np.float64(0.0), 'detail inside cubes, share of the real brain': np.float64(1.0), 'cube edge ratio (1 = none)': np.float64(1.02)}
+hybrid {'error': np.float64(0.0818), 'detail inside cubes, share of the real brain': np.float64(0.559), 'cube edge ratio (1 = none)': np.float64(1.03)}
+generator {'error': np.float64(0.1189), 'detail inside cubes, share of the real brain': np.float64(0.836), 'cube edge ratio (1 = none)': np.float64(2.3)}
+mean of 8, generator {'error': np.float64(0.0962), 'detail inside cubes, share of the real brain': np.float64(0.582), 'cube edge ratio (1 = none)': np.float64(1.61)}
+hybrid generator {'error': np.float64(0.0963), 'detail inside cubes, share of the real brain': np.float64(0.937), 'cube edge ratio (1 = none)': np.float64(1.03)}
+mean of 8, hybrid generator {'error': np.float64(0.0788), 'detail inside cubes, share of the real brain': np.float64(0.643), 'cube edge ratio (1 = none)': np.float64(1.02)}
+Answer: cube edge ratio 2.3 before, 1.03 with the hybrid; detail 94% of a real brain; error of one guess 0.0963.

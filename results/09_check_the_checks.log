@@ -1,0 +1,24 @@
+{
+ "average of the 396 training brains": 0.1229,
+ "average of the 20 new brains": 0.0776,
+ "real brain": {
+  "step at cube borders": 0.0549,
+  "step inside cubes": 0.0539,
+  "ratio": 1.02
+ },
+ "U-Net": {
+  "step at cube borders": 0.0301,
+  "step inside cubes": 0.0291,
+  "ratio": 1.03
+ },
+ "transformer": {
+  "step at cube borders": 0.0401,
+  "step inside cubes": 0.0285,
+  "ratio": 1.4
+ },
+ "generator": {
+  "step at cube borders": 0.1035,
+  "step inside cubes": 0.0451,
+  "ratio": 2.3
+ }
+}

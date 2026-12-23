@@ -1,0 +1,14 @@
+numbers to learn: 3250034
+U-Net step 500/6000  loss -1.2654  error in the gaps, 3 slices: 0.1133
+U-Net step 1000/6000  loss -1.4129  error in the gaps, 3 slices: 0.1106
+U-Net step 1500/6000  loss -1.3342  error in the gaps, 3 slices: 0.1000
+U-Net step 2000/6000  loss -1.5133  error in the gaps, 3 slices: 0.0950
+U-Net step 2500/6000  loss -1.5629  error in the gaps, 3 slices: 0.0920
+U-Net step 3000/6000  loss -1.6428  error in the gaps, 3 slices: 0.0900
+U-Net step 3500/6000  loss -1.5656  error in the gaps, 3 slices: 0.0864
+U-Net step 4000/6000  loss -1.8672  error in the gaps, 3 slices: 0.0857
+U-Net step 4500/6000  loss -1.9286  error in the gaps, 3 slices: 0.0828
+U-Net step 5000/6000  loss -1.8075  error in the gaps, 3 slices: 0.0819
+U-Net step 5500/6000  loss -1.7842  error in the gaps, 3 slices: 0.0820
+U-Net step 6000/6000  loss -1.5898  error in the gaps, 3 slices: 0.0821
+Answer: the U-Net is off by 0.082 (grey values 0 to 1) in the gaps of brains it has not seen.

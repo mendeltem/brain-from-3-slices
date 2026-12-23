@@ -1,0 +1,26 @@
+[
+ {
+  "say": "So which brain should we show, if every sharp one is partly invented?",
+  "role": "question"
+ },
+ {
+  "say": "We ask the generator {eight}eight times. Where all eight {agree}agree, the slices tell us something. Where they {differ}differ, nobody knows.",
+  "role": "idea"
+ },
+ {
+  "say": "And the {mean}average of the eight is the best answer in the whole exam: {best}0.079.",
+  "role": "example"
+ },
+ {
+  "say": "But remember the limit. A small {bleed}bleeding between the slices was never measured, so no network can show it. This is a lesson, not a medical device.",
+  "role": "fails"
+ },
+ {
+  "say": "Now it is your turn. Write {s1}attention by hand. {s2}Train. {s3}Measure against a simple answer. {s4}Fine-tune with [LoRA](/lˈɔɹə/). {s5}Generate. Twelve short scripts are waiting in the repository.",
+  "role": "example"
+ },
+ {
+  "say": "Three slices give you a {pl}plausible brain. The {map}map tells you which parts to believe.",
+  "role": "recap"
+ }
+]

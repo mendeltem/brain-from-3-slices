@@ -1,0 +1,115 @@
+{
+ "brains": 50,
+ "slices": {
+  "3": {
+   "share of the brain that was given": 0.0545,
+   "average brain": {
+    "mean": 0.1004,
+    "sd": 0.0112
+   },
+   "U-Net": {
+    "mean": 0.0815,
+    "sd": 0.0122
+   },
+   "transformer": {
+    "mean": 0.0811,
+    "sd": 0.0127
+   },
+   "brains where the transformer beats the average brain": 50,
+   "brains where the transformer beats the U-Net": 34
+  },
+  "6": {
+   "share of the brain that was given": 0.066,
+   "average brain": {
+    "mean": 0.0995,
+    "sd": 0.0112
+   },
+   "U-Net": {
+    "mean": 0.0804,
+    "sd": 0.0108
+   },
+   "transformer": {
+    "mean": 0.0807,
+    "sd": 0.012
+   },
+   "brains where the transformer beats the average brain": 50,
+   "brains where the transformer beats the U-Net": 24
+  },
+  "12": {
+   "share of the brain that was given": 0.1679,
+   "average brain": {
+    "mean": 0.0997,
+    "sd": 0.0112
+   },
+   "U-Net": {
+    "mean": 0.0665,
+    "sd": 0.01
+   },
+   "transformer": {
+    "mean": 0.0754,
+    "sd": 0.0116
+   },
+   "brains where the transformer beats the average brain": 50,
+   "brains where the transformer beats the U-Net": 0
+  },
+  "24": {
+   "share of the brain that was given": 0.3356,
+   "average brain": {
+    "mean": 0.1006,
+    "sd": 0.0112
+   },
+   "U-Net": {
+    "mean": 0.0555,
+    "sd": 0.0073
+   },
+   "transformer": {
+    "mean": 0.0687,
+    "sd": 0.0102
+   },
+   "brains where the transformer beats the average brain": 50,
+   "brains where the transformer beats the U-Net": 0
+  }
+ },
+ "expected_vs_real_error_3_slices": [
+  [
+   0.0193,
+   0.0183
+  ],
+  [
+   0.0382,
+   0.0376
+  ],
+  [
+   0.0539,
+   0.0548
+  ],
+  [
+   0.0652,
+   0.0663
+  ],
+  [
+   0.0747,
+   0.0756
+  ],
+  [
+   0.084,
+   0.0846
+  ],
+  [
+   0.094,
+   0.0938
+  ],
+  [
+   0.1059,
+   0.1051
+  ],
+  [
+   0.1216,
+   0.1211
+  ],
+  [
+   0.16,
+   0.1542
+  ]
+ ]
+}

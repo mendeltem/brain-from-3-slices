@@ -1,0 +1,20 @@
+{
+ "before": {
+  "error": 0.1011,
+  "numbers trained": 0
+ },
+ "full fine-tuning": {
+  "error": 0.0665,
+  "numbers trained": 15445120
+ },
+ "LoRA": {
+  "error": 0.0672,
+  "numbers trained": 393216
+ },
+ "brains": {
+  "for fine-tuning": 20,
+  "for measuring": 49,
+  "better after full": 49,
+  "better after LoRA": 49
+ }
+}

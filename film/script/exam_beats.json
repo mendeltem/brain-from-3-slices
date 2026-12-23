@@ -1,0 +1,26 @@
+[
+ {
+  "say": "Now the exam: fifty unseen brains. Who wins, the U-Net or the transformer?",
+  "role": "question"
+ },
+ {
+  "say": "The transformer is newer, so you would bet on it.",
+  "role": "guess"
+ },
+ {
+  "say": "With three slices, simply showing the {avg}average brain is off by 0.100, on the grey scale from zero to one. The {unet}U-Net is off by 0.082, the {tr}transformer by 0.081. That is a tie.",
+  "role": "fails"
+ },
+ {
+  "say": "With {more}twenty-four slices, the {win}U-Net wins, in all fifty brains. And it had seen only a {quarter}quarter as many training examples.",
+  "role": "fails"
+ },
+ {
+  "say": "Our reading: the U-Net carries fine detail {short}straight across, through its shortcuts. The transformer squeezes every {cube}cube into one token, and has to learn from data what the U-Net has built in.",
+  "role": "idea"
+ },
+ {
+  "say": "New does not mean better. Always measure against a {simple}simple answer, and against the network you already have.",
+  "role": "recap"
+ }
+]

@@ -1,0 +1,30 @@
+numbers to learn: 17020201
+generator step 500/14000  loss 0.3726
+generator step 1000/14000  loss 0.1055
+generator step 1500/14000  loss 0.1018
+generator step 2000/14000  loss 0.1203
+generator step 2500/14000  loss 0.0699
+generator step 3000/14000  loss 0.0573
+generator step 3500/14000  loss 0.0693
+generator step 4000/14000  loss 0.0611
+generator step 4500/14000  loss 0.0502
+generator step 5000/14000  loss 0.0560
+generator step 5500/14000  loss 0.0589
+generator step 6000/14000  loss 0.1029
+generator step 6500/14000  loss 0.0651
+generator step 7000/14000  loss 0.0653
+generator step 7500/14000  loss 0.0631
+generator step 8000/14000  loss 0.0672
+generator step 8500/14000  loss 0.0507
+generator step 9000/14000  loss 0.0593
+generator step 9500/14000  loss 0.0425
+generator step 10000/14000  loss 0.0525
+generator step 10500/14000  loss 0.0624
+generator step 11000/14000  loss 0.0476
+generator step 11500/14000  loss 0.0687
+generator step 12000/14000  loss 0.0491
+generator step 12500/14000  loss 0.0706
+generator step 13000/14000  loss 0.0589
+generator step 13500/14000  loss 0.0739
+generator step 14000/14000  loss 0.0446
+Answer: the second generator is trained. Step 12 measures it.

@@ -1,0 +1,26 @@
+[
+ {
+  "say": "You have three pictures of one brain: from the {side}side, from the {front}front, and from {top}above. Can a network build the whole brain from them?",
+  "role": "question"
+ },
+ {
+  "say": "It looks like a puzzle with a few missing pieces. A good network should simply complete it.",
+  "role": "guess"
+ },
+ {
+  "say": "But count the pieces. The three slices hold {five}five percent of this brain. The other ninety-five percent were {never}never measured. No network can know them. It can only guess well.",
+  "role": "fails"
+ },
+ {
+  "say": "So we ask for two things. A {brain}brain that fits the slices. And a {map}gap map, that says for every point how much to believe it.",
+  "role": "idea"
+ },
+ {
+  "say": "We build it ourselves, in PyTorch, from public scans. {train}396 brains to learn from. And {test}fifty brains for the exam, that the networks do not see before. Each one is a grid of points, two millimetres apart.",
+  "role": "example"
+ },
+ {
+  "say": "We start with the network you know, the {u}U-Net. Then we build a {t}transformer, fine-tune it with [LoRA](/lˈɔɹə/), and end with a {g}generator.",
+  "role": "recap"
+ }
+]

@@ -1,0 +1,2 @@
+{"error": {"mean network": 0.0811, "one generated brain": 0.1189, "mean of 8 generated brains": 0.0962}, "sharpness": {"real brain": 0.0631, "mean network": 0.0397, "generated brain": 0.0599}, "spread_vs_real_error": [[0.0241, 0.04], [0.0426, 0.06], [0.0555, 0.0719], [0.0672, 0.081], [0.0791, 0.089], [0.0921, 0.0974], [0.1072, 0.107], [0.1259, 0.1183], [0.1525, 0.134], [0.2128, 0.1635]]}
+Answer: the generated brain is 95% as sharp as a real one (mean network 63%), but its error is 0.1189 against 0.0811. Sharp is not the same as right.

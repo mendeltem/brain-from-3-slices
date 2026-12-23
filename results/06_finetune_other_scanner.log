@@ -1,0 +1,9 @@
+before {'error': 0.1011, 'numbers trained': 0}
+full fine-tuning step 500/600  loss -1.9478  error in the gaps, 3 slices: nan
+full fine-tuning step 600/600  loss -1.9422  error in the gaps, 3 slices: nan
+full fine-tuning {'error': 0.0665, 'numbers trained': 15445120}
+LoRA step 500/600  loss -1.9262  error in the gaps, 3 slices: nan
+LoRA step 600/600  loss -1.9175  error in the gaps, 3 slices: nan
+LoRA {'error': 0.0672, 'numbers trained': 393216}
+{'for fine-tuning': 20, 'for measuring': 49, 'better after full': 49, 'better after LoRA': 49}
+Answer: error 0.1011 before, 0.0665 after full fine-tuning, 0.0672 with LoRA, which trained only 2.5% of the numbers.

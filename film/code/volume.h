@@ -1,0 +1,23 @@
+// real brains as volumes: 80 x 96 x 80 bytes, cut open by a clip box. x = left-right, y = bottom-top, z = back-front (as in the data: X, Z, Y)
+static const int NX=80,NY=96,NZ=80; static map<string,vector<unsigned char>> VOLS;
+struct Vol{const unsigned char*show;V c;double s;V lo,hi;double al;int pal;double iso;V tint;double tm;double em;};   // s = length of 96 points; lo, hi = visible part (0..1); pal 0 grey, 1 heat; iso = grey value of the outer surface, 0 = plain brain shape
+struct VHit{double t;V col;double al;}; static vector<Vol> VS; static const unsigned char*MASK=nullptr;
+static void loadvols(const char*me){ string d=string(me); d=d.substr(0,d.rfind('/'))+"/vol/"; for(string n:{"mask","real","average","unet","transformer","unsure","other","cubes","mean8","differ","noise","guess1","guess2","guess3","guess4","guess5","guess6","guess7","guess8"}){ ifstream f(d+n+".raw",ios::binary); vector<unsigned char> v((istreambuf_iterator<char>(f)),{}); if(v.size()!=(size_t)NX*NY*NZ){ fprintf(stderr,"volume %s missing\n",n.c_str()); exit(3); } VOLS[n]=v; } MASK=VOLS["mask"].data(); }
+static inline double vox(const unsigned char*v,int i,int j,int k){ return (i<0||j<0||k<0||i>=NX||j>=NY||k>=NZ)?0:v[(i*NY+j)*NZ+k]/255.; }
+static double tri(const unsigned char*v,V p){ double x=p.x-.5,y=p.y-.5,z=p.z-.5; int i=floor(x),j=floor(y),k=floor(z); double a=x-i,b=y-j,c=z-k; double r=0; for(int q=0;q<8;q++) r+=vox(v,i+(q&1),j+((q>>1)&1),k+(q>>2))*((q&1)?a:1-a)*((q&2)?b:1-b)*((q&4)?c:1-c); return r; }
+static V heat(double x){ x=clamp01(x); static const V c[6]={{.03,.02,.09},{.25,.07,.42},{.55,.16,.50},{.87,.29,.39},{.99,.60,.38},{1.,.93,.65}}; double u=x*5; int i=min(4,(int)u); return mix(c[i],c[i+1],u-i); }
+static const V VL=norm(V{.45,1.,.55});
+static double inside(const Vol&v,V p){ double m=tri(MASK,p); return v.iso<=0?m:min(m,tri(v.show,p)/(2*v.iso)); }      // > .5 = inside
+static bool hitvol(const Vol&v,const V&o,const V&d,VHit&h){ double u=v.s/96; // world -> voxel (i along x, j = data Y along z, k = data Z along y)
+  V a=o-v.c; V p{a.x/u+NX/2.,a.z/u+NY/2.,a.y/u+NZ/2.}, r{d.x/u,d.z/u,d.y/u}; double t0=1e-6,t1=1e30; int ax=-1; const double pp[3]={p.x,p.y,p.z},rr[3]={r.x,r.y,r.z},lo[3]={v.lo.x*NX,v.lo.z*NY,v.lo.y*NZ},hi[3]={v.hi.x*NX,v.hi.z*NY,v.hi.y*NZ};
+  for(int k=0;k<3;k++){ if(fabs(rr[k])<1e-12){ if(pp[k]<lo[k]||pp[k]>hi[k]) return false; continue; } double q=(lo[k]-pp[k])/rr[k],w=(hi[k]-pp[k])/rr[k]; if(q>w)swap(q,w); if(q>t0){t0=q;ax=k;} t1=min(t1,w); } if(t0>=t1) return false;
+  auto paint=[&](double g){ V c=v.pal==1?heat(g):V{g,g,g}*.95+V{.02,.02,.03}; return mix(c,mul(c,v.tint)*1.25,v.tm); };
+  double eps=1e-3*u; V q=p+r*(t0+eps); if(tri(MASK,q)>.5){ double g=v.pal==1||1?tri(v.show,q):0; h={t0,paint(g)*(.96+v.em),v.al}; return true; }
+  double st=.8*u; for(double t=t0+st;t<t1;t+=st){ q=p+r*t; if(inside(v,q)>.5){ double A=t-st,B=t; for(int i=0;i<5;i++){ double m=.5*(A+B); if(inside(v,p+r*m)>.5) B=m; else A=m; } q=p+r*B; double e=1.; V n{inside(v,q-V{e,0,0})-inside(v,q+V{e,0,0}),inside(v,q-V{0,e,0})-inside(v,q+V{0,e,0}),inside(v,q-V{0,0,e})-inside(v,q+V{0,0,e})}; V N=norm(V{n.x,n.z,n.y}+V{1e-9,0,0});
+      V in=q-n*(1.2/max(1e-6,sqrt(dot(n,n)))); double g=tri(v.show,in); V c=v.pal==1?heat(g):mix(V{.80,.70,.66},V{1,.96,.92},clamp01((g-.4)*1.8))*(.35+.75*g); c=mix(c,mul(c,v.tint)*1.25,v.tm); double l=.40+.12*N.y+.70*max(0.,dot(N,VL)); h={B,c*(l+v.em),v.al}; return true; } }
+  return false; }
+static int volhits(const V&o,const V&d,VHit*h){ int n=0; for(auto&v:VS) if(n<24&&v.al>.02&&hitvol(v,o,d,h[n])) n++; sort(h,h+n,[](const VHit&a,const VHit&b){return a.t<b.t;}); return n; }
+static bool volshadow(const V&p){ for(auto&v:VS){ if(v.al<.6||v.hi.x-v.lo.x<.1||v.hi.y-v.lo.y<.1||v.hi.z-v.lo.z<.1) continue; double u=v.s/96; V a=p-v.c; V q{a.x/(u*38),a.y/(u*36),a.z/(u*46)},r{VL.x/(u*38),VL.y/(u*36),VL.z/(u*46)}; double A=dot(r,r),B=dot(q,r),C=dot(q,q)-1; if(B*B-A*C>0) return true; } return false; }
+static void brain(const string&n,V c,double s,double al=1,V lo={0,0,0},V hi={1,1,1},int pal=0,double iso=.45,V tint={1,1,1},double tm=0,double em=0){ if(al<.02||s<.05||hi.x-lo.x<.002||hi.y-lo.y<.002||hi.z-lo.z<.002) return; VS.push_back({VOLS.at(n).data(),c,s,lo,hi,al,pal,pal==1?0:iso,tint,tm,em}); }
+// the three given slices, one point (2 mm) thick; a = how far each one is there
+static void slices(V c,double s,double ax=1,double ay=1,double az=1,double em=0,const string&n="real"){ const V t{.75,.92,1.}; double x=40.5/80,y=40.5/80,z=48.5/96,w=.011; brain(n,c+V{-3.*(1-ax),0,0},s*(ax>.02),ax,{x-w,0,0},{x+w,1,1},0,.0,t,.6,em); brain(n,c+V{0,0,3.*(1-az)},s*(az>.02),az,{0,0,z-w},{1,1,z+w},0,.0,t,.6,em); brain(n,c+V{0,3.*(1-ay),0},s*(ay>.02),ay,{0,y-w,0},{1,y+w,1},0,.0,t,.6,em); }

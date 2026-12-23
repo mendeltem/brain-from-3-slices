@@ -1,0 +1,26 @@
+[
+ {
+  "say": "Look at the filled brain again. Why is it so blurred?",
+  "role": "question"
+ },
+ {
+  "say": "Because {many}many brains fit the same three slices. The safest answer is their {mean}average. And an average of many folds is a blur.",
+  "role": "idea"
+ },
+ {
+  "say": "A generator does not average. It starts from pure {noise}noise, and walks in {steps}forty small steps to {one}one possible brain.",
+  "role": "idea"
+ },
+ {
+  "say": "Our first generator looked sharp. But part of that was fake: {edge}edges between the cubes, more than twice as strong as the steps inside them.",
+  "role": "fails"
+ },
+ {
+  "say": "So we joined both ideas: a {u}U-Net for the detail, with the {t}transformer in its middle, for the overview. The edges are {gone}gone. And the folds have {det}94 percent of the detail of a real brain.",
+  "role": "example"
+ },
+ {
+  "say": "But compare it with the {real}real brain. The folds are in other places. One sharp guess is off by {sharp}0.096, the blurred one only by {blur}0.081. Sharp is not the same as right.",
+  "role": "recap"
+ }
+]

@@ -1,0 +1,8 @@
+__pycache__/
+data/
+*.pt
+*.npy
+*.raw
+env.sh
+run_hybrid.sh
+wait_and_run.sh

@@ -1,0 +1,22 @@
+numbers to learn: 15617408
+generator step 500/10000  loss 0.7096
+generator step 1000/10000  loss 0.1992
+generator step 1500/10000  loss 0.3004
+generator step 2000/10000  loss 0.1211
+generator step 2500/10000  loss 0.1201
+generator step 3000/10000  loss 0.1038
+generator step 3500/10000  loss 0.1748
+generator step 4000/10000  loss 0.1781
+generator step 4500/10000  loss 0.1095
+generator step 5000/10000  loss 0.0889
+generator step 5500/10000  loss 0.0947
+generator step 6000/10000  loss 0.1059
+generator step 6500/10000  loss 0.0947
+generator step 7000/10000  loss 0.0852
+generator step 7500/10000  loss 0.1440
+generator step 8000/10000  loss 0.0893
+generator step 8500/10000  loss 0.1141
+generator step 9000/10000  loss 0.0791
+generator step 9500/10000  loss 0.0859
+generator step 10000/10000  loss 0.0841
+Answer: the generator is trained. Step 8 measures whether sharper also means more correct.

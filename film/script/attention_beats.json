@@ -1,0 +1,26 @@
+[
+ {
+  "say": "How can a network fill a gap, when the useful hint is on the other side of the brain?",
+  "role": "question"
+ },
+ {
+  "say": "A U-Net looks at a small {cube}cube around each point. Stack the layers, shrink the image, and the view {grow}grows.",
+  "role": "guess"
+ },
+ {
+  "say": "That works. But a hint from far away has to {down}climb down through many layers, and {up}up again.",
+  "role": "fails"
+ },
+ {
+  "say": "A transformer first cuts the brain into {cubes}cubes, eight by eight by eight points. Ten by twelve by ten of them: {n}1,200 cubes. Each cube becomes a list of {vec}384 numbers, a token, together with its {place}place in the brain.",
+  "role": "idea"
+ },
+ {
+  "say": "Now every token asks a question, the {q}query. Every token shows what it offers, the {k}key. Where they fit, the content flows, the {v}value. In our small example, the gap takes about a third from each {two}edge that fits, and almost nothing from the {far}one that does not.",
+  "role": "example"
+ },
+ {
+  "say": "That is attention. In a {one}single layer, every cube can hear every other cube. We stack {eight}eight such blocks: fifteen million numbers that can learn.",
+  "role": "recap"
+ }
+]

@@ -1,0 +1,18 @@
+numbers to learn: 16782098
+hybrid step 500/8000  loss -1.2747  error in the gaps, 3 slices: 0.1144
+hybrid step 1000/8000  loss -1.4246  error in the gaps, 3 slices: 0.1005
+hybrid step 1500/8000  loss -1.4295  error in the gaps, 3 slices: 0.0964
+hybrid step 2000/8000  loss -1.6104  error in the gaps, 3 slices: 0.0944
+hybrid step 2500/8000  loss -1.5915  error in the gaps, 3 slices: 0.0913
+hybrid step 3000/8000  loss -1.6426  error in the gaps, 3 slices: 0.0913
+hybrid step 3500/8000  loss -1.5315  error in the gaps, 3 slices: 0.0944
+hybrid step 4000/8000  loss -1.7601  error in the gaps, 3 slices: 0.0911
+hybrid step 4500/8000  loss -1.9040  error in the gaps, 3 slices: 0.0860
+hybrid step 5000/8000  loss -1.7925  error in the gaps, 3 slices: 0.0858
+hybrid step 5500/8000  loss -1.7551  error in the gaps, 3 slices: 0.0854
+hybrid step 6000/8000  loss -1.5580  error in the gaps, 3 slices: 0.0850
+hybrid step 6500/8000  loss -1.6386  error in the gaps, 3 slices: 0.0851
+hybrid step 7000/8000  loss -1.7519  error in the gaps, 3 slices: 0.0846
+hybrid step 7500/8000  loss -1.6087  error in the gaps, 3 slices: 0.0843
+hybrid step 8000/8000  loss -1.6236  error in the gaps, 3 slices: 0.0843
+Answer: the hybrid is off by 0.084 (grey values 0 to 1) in the gaps of brains it has not seen.

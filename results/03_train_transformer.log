@@ -1,0 +1,26 @@
+numbers to learn: 15445120
+transformer step 500/12000  loss -1.2096  error in the gaps, 3 slices: 0.1217
+transformer step 1000/12000  loss -1.2776  error in the gaps, 3 slices: 0.1083
+transformer step 1500/12000  loss -1.4632  error in the gaps, 3 slices: 0.1019
+transformer step 2000/12000  loss -1.4902  error in the gaps, 3 slices: 0.1037
+transformer step 2500/12000  loss -1.5371  error in the gaps, 3 slices: 0.0983
+transformer step 3000/12000  loss -1.6243  error in the gaps, 3 slices: 0.0957
+transformer step 3500/12000  loss -1.5199  error in the gaps, 3 slices: 0.0957
+transformer step 4000/12000  loss -1.4748  error in the gaps, 3 slices: 0.0943
+transformer step 4500/12000  loss -1.5997  error in the gaps, 3 slices: 0.0910
+transformer step 5000/12000  loss -1.5605  error in the gaps, 3 slices: 0.0929
+transformer step 5500/12000  loss -1.6598  error in the gaps, 3 slices: 0.0899
+transformer step 6000/12000  loss -1.5484  error in the gaps, 3 slices: 0.0892
+transformer step 6500/12000  loss -1.5774  error in the gaps, 3 slices: 0.0885
+transformer step 7000/12000  loss -1.6758  error in the gaps, 3 slices: 0.0876
+transformer step 7500/12000  loss -1.6407  error in the gaps, 3 slices: 0.0867
+transformer step 8000/12000  loss -1.7275  error in the gaps, 3 slices: 0.0863
+transformer step 8500/12000  loss -1.6172  error in the gaps, 3 slices: 0.0857
+transformer step 9000/12000  loss -1.8066  error in the gaps, 3 slices: 0.0851
+transformer step 9500/12000  loss -1.7133  error in the gaps, 3 slices: 0.0847
+transformer step 10000/12000  loss -1.8055  error in the gaps, 3 slices: 0.0843
+transformer step 10500/12000  loss -1.6484  error in the gaps, 3 slices: 0.0842
+transformer step 11000/12000  loss -1.6774  error in the gaps, 3 slices: 0.0840
+transformer step 11500/12000  loss -1.6222  error in the gaps, 3 slices: 0.0839
+transformer step 12000/12000  loss -1.7847  error in the gaps, 3 slices: 0.0839
+Answer: the transformer is off by 0.084 (grey values 0 to 1) in the gaps of brains it has not seen.

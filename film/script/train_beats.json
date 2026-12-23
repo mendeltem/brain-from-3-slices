@@ -1,0 +1,26 @@
+[
+ {
+  "say": "Who tells the network what belongs in the gap? Nobody has labelled anything.",
+  "role": "question"
+ },
+ {
+  "say": "The brain itself is the answer key. We take a whole brain, and {hide}hide almost everything. The network {guess}guesses. We {comp}compare with the original, and correct every number a little.",
+  "role": "idea"
+ },
+ {
+  "say": "Now the trick for the gap map. For every point the network gives {two}two numbers: a grey value, and how far {off}off it expects to be. Doubt is allowed, but it {cost}costs. So the network admits doubt only where it helps.",
+  "role": "idea"
+ },
+ {
+  "say": "We repeat this {steps}twelve thousand times. On brains that are not used for learning, the error falls from {a}0.122 to {b}0.084. Grey values run from zero to one.",
+  "role": "example"
+ },
+ {
+  "say": "And is the doubt honest? We sort all points from sure to unsure. Where it expects an error of {lo}two percent, we measure two. Where it expects {hi}sixteen, we measure fifteen.",
+  "role": "example"
+ },
+ {
+  "say": "So the map can be trusted, on average. {dark}Dark means: believe it. {bright}Bright means: this is a guess.",
+  "role": "recap"
+ }
+]

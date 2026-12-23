@@ -1,0 +1,26 @@
+[
+ {
+  "say": "Next, scans arrive from another hospital, with another {scan}scanner. The error jumps to {err}0.101. What now?",
+  "role": "question"
+ },
+ {
+  "say": "We could train all {all}fifteen million numbers again, with twenty new brains.",
+  "role": "guess"
+ },
+ {
+  "say": "That works: the error falls to {full}0.067. But every hospital then needs its own {copy}full copy.",
+  "role": "fails"
+ },
+ {
+  "say": "[LoRA](/lˈɔɹə/), low-rank adaptation, leaves the big network {freeze}frozen. Beside each large layer we add a thin {detour}detour: down to eight numbers, and up again. Only the detour learns. That is {few}two and a half percent of all its numbers.",
+  "role": "idea"
+ },
+ {
+  "say": "The result is {res}0.067 as well. And the honest comparison: the plain {avg}average of the twenty new brains reaches 0.078. So [LoRA](/lˈɔɹə/) learned more than an average.",
+  "role": "example"
+ },
+ {
+  "say": "One big network, and a small {plug}plug-in for every hospital.",
+  "role": "recap"
+ }
+]
