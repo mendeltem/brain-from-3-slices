@@ -59,7 +59,7 @@ You need Linux, an NVIDIA GPU with about 10 GB of free memory, [FSL](https://fsl
 ```bash
 pip install -r requirements.txt
 python 01_attention_by_hand.py      # works at once, no data, no GPU
-python test_gaplib.py               # invented numbers, no data
+python test_gaplib.py               # invented numbers, no data; about a minute on a GPU, very slow without one
 
 mkdir -p data/raw && cd data/raw
 wget https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar && tar xf IXI-T1.tar && cd ../..
